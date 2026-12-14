@@ -1,15 +1,164 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="utf-8"/>
-<meta name="viewport" content="width=device-width, initial-scale=1"/>
-<title>Privacy Policy — Poker Tracker</title>
-<style>
-body{font-family:system-ui,-apple-system,Segoe UI,Roboto,sans-serif;max-width:720px;margin:40px auto;padding:0 16px;line-height:1.55;color:#111;background:#fff}
-h1{font-size:1.8rem} h2{margin-top:2rem;font-size:1.25rem}
-a{color:#0b57d0}
-</style>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Poker Bankroll Manager (Poker Tracker)</title>
+  <style>
+    :root {
+      --bg: #0B0F0E;
+      --card: #121917;
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #F3EFE6;
+      --muted: #9BA7A1;
+      --accent: #D8B973;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 18px 80px;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 32px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(216, 185, 115, 0.12);
+      border: 1px solid rgba(216, 185, 115, 0.3);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 28px;
+      line-height: 1.25;
+      margin: 0 0 14px;
+      color: #FFFFFF;
+    }
+    .meta {
+      font-size: 14px;
+      color: var(--muted);
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .meta code {
+      color: var(--accent);
+      background: rgba(255, 255, 255, 0.05);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+    h2 {
+      font-size: 18px;
+      color: #FFFFFF;
+      margin: 28px 0 10px;
+    }
+    p, li {
+      font-size: 15px;
+      color: #DCE2DF;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 10px 0 18px;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+  </style>
 </head>
 <body>
-<h1>Privacy Policy — Poker Tracker</h1><p>**Effective date:** September 13, 2026  <br>**Developer:** New Era Labs (operated by Simon Loewen / New Era Intelligence Inc.)  <br>**Contact:** simon@neweraintelligence.com  <br>**App:** Poker Tracker (`com.simonloewen.pokertracker`)</p><h2>Summary</h2><p>Poker Tracker is a personal utility for logging live poker sessions (home games and live tables). It is not an online poker client and does not let you play or wager.</p><h2>Information we collect</h2><p>Depending on how you use the app, we may process:</p><ul><li>**Account and session data** you create (session logs, notes, settings), which may sync through our backend (Supabase) so your log can follow you across devices.</li><li>**Photos** you choose to attach (table photo, payout slip, or receipt), if you use camera or photo library features.</li><li>**Audio** you choose to record for a hand note, if you use the microphone feature. Raw audio handling may be processed to create a structured note; we do not sell audio.</li><li>**Device notifications** related to an active live session, if you grant notification permission.</li><li>**Basic diagnostics** needed to keep the app reliable (for example crash information), if enabled.</li></ul><p>We do not use your data for advertising networks. We do not sell your personal information.</p><h2>How we use information</h2><ul><li>Provide the session log, attachments, and hand-note features you request</li><li>Sync and back up your account/session data when backend sync is enabled</li><li>Operate, secure, and improve the app</li><li>Respond to support requests</li></ul><h2>Sharing</h2><p>We use service providers that process data on our behalf (for example cloud hosting/database). They are not permitted to use your data for their own marketing. We may disclose information if required by law.</p><h2>Permissions</h2><ul><li>**Camera / photos:** only when you attach evidence to a session</li><li>**Microphone:** only when you record a hand note</li><li>**Notifications:** for live-session reminders you enable</li></ul><p>You can deny permissions; core logging may still work with reduced features.</p><h2>Retention</h2><p>We keep account and session data while your account is active or as needed to provide the service. You may request deletion by emailing the contact above.</p><h2>Children</h2><p>Poker Tracker is for adults. It is not directed to children under 13 (or the minimum age in your region).</p><h2>Changes</h2><p>We may update this policy. The effective date above will change when we do. Continued use after an update means you accept the revised policy.</p><h2>Contact</h2><p>Questions or deletion requests: **simon@neweraintelligence.com**</p>
-</body></html>
+  <main class="container">
+    <span class="badge">New Era Labs · Official Privacy Policy</span>
+    <h1>Privacy Policy — Poker Bankroll Manager (Poker Tracker)</h1>
+    <div class="meta">
+      <strong>Effective Date:</strong> December 14, 2026<br />
+      <strong>Developer:</strong> New Era Intelligence Inc. ("New Era Labs", "we", "us", or "our")<br />
+      <strong>Package ID:</strong> <code>com.simonloewen.pokertracker</code><br />
+      <strong>Privacy &amp; Support Contact:</strong> <a href="mailto:simon@neweraintelligence.com">simon@neweraintelligence.com</a> · <a href="https://neweraintelligence.com">https://neweraintelligence.com</a>
+    </div>
+
+    <h2>1. Overview</h2>
+    <p>Poker Bankroll Manager (Poker Tracker) is a personal utility for logging live and home-game poker sessions, bankroll movements, expenses, table photos, and voice hand notes. It is a private record-keeping ledger — not an online poker client, not a HUD, and not a gambling or wagering platform.</p>
+
+    <h2>2. Information Stored &amp; Processed</h2>
+    <ul>
+      <li><strong>Session & Bankroll Records:</strong> Cash game and tournament session logs, buy-ins, cash-outs, durations, venues, bankroll ledger entries, staking calculations, and structured hand notes. In local-first mode, records are stored on your device; when optional cloud sync (Supabase) is enabled, your account and session data are encrypted in transit (HTTPS/TLS) and backed up to your private account.</li>
+<li><strong>Photos & Receipts (Optional):</strong> Table photos, payout slips, or expense receipts you choose to capture with your camera or select from your photo library to attach to a session.</li>
+<li><strong>Voice Hand Notes (Optional):</strong> Audio clips you choose to record with your microphone when capturing a spoken hand note. Audio is used solely to create your session hand note and is never sold or shared with advertisers.</li>
+<li><strong>Active Session Timer & Foreground Notification:</strong> Elapsed session time and live session state displayed in an ongoing Android foreground notification while you are at the table.</li>
+    </ul>
+    <p>We do not sell your personal information and we do not include third-party advertising networks. When optional cloud backup (Supabase) is used, data is processed strictly to sync and back up your personal log.</p>
+
+    <h3>Anonymous usage and crash data</h3>
+    <p>Poker Bankroll Manager uses Google Firebase Analytics and Firebase Crashlytics (provided by Google LLC) to understand, in aggregate, whether the app is working and being used. It records a small set of anonymous events: the app opening, finishing setup, the first time you use the main feature, opening the Pro screen, and buying Pro. Firebase also measures standard retention figures such as first open, sessions and engagement time, and sends crash reports that include the device model, Android version and app version. This data is tied to a random app instance ID, not to your name, email or account. Google derives an approximate country or city from your IP address; the IP address itself is not stored in our reports. These events never contain anything you type or save in the app: no records, notes, photos, names, amounts or precise location. We do not use the advertising ID, ad personalization is turned off, and we never sell this data or use it for advertising. Analytics data is kept for up to 14 months, crash reports for up to 90 days. Clearing the app's data or uninstalling resets the app instance ID.</p>
+
+    <h2>3. Android Permissions &amp; Why We Request Them</h2>
+    <ul>
+      <li><strong>Camera & Photos (CAMERA / READ_MEDIA_IMAGES):</strong> Used only when you initiate attaching a table photo, payout slip, or receipt to a session.</li>
+<li><strong>Microphone (RECORD_AUDIO):</strong> Used only when you tap to record a voice hand note.</li>
+<li><strong>Foreground Service & Notifications (FOREGROUND_SERVICE / POST_NOTIFICATIONS):</strong> Used to keep your active live-table session timer running reliably while your phone is locked in your pocket and to show your elapsed session time in the notification shade.</li>
+    </ul>
+
+    <h2>4. Data Sharing &amp; Third Parties</h2>
+    <p>You can export your session history as CSV or share a session summary card using the Android system share sheet (expo-sharing). We do not share your data with third-party marketers or data brokers.</p>
+
+    <h2>5. Data Retention &amp; Deletion Controls</h2>
+    <p>You can delete individual sessions and attachments in the app. To delete your account, open Profile and tap Delete account. That permanently deletes the cloud account when this phone is linked to one, the sessions and photos stored with it, and the book on that phone. On the sign-in screen, Delete account removes a cloud account that has not been copied onto the phone yet. If you cannot open the app, email simon@neweraintelligence.com.</p>
+
+    <h2>6. Non-Gambling Utility Declaration</h2>
+    <p>Poker Bankroll Manager is strictly a financial and session record-keeping notebook for players tracking their own live table history. It does not offer real-money gaming, wagering, deposits, or payouts.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>Poker Bankroll Manager (Poker Tracker) is designed for adults and is not directed to children under the age of 13 (or the minimum legal age in your jurisdiction). We do not knowingly collect personal information from children.</p>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any updates will be published at this URL with an updated Effective Date.</p>
+
+    <h2>9. Contact Us</h2>
+    <p>For privacy questions or support, contact:<br />
+    <strong>New Era Intelligence Inc. (New Era Labs)</strong><br />
+    Calgary, Alberta, Canada<br />
+    Email: <a href="mailto:simon@neweraintelligence.com">simon@neweraintelligence.com</a><br />
+    Website: <a href="https://neweraintelligence.com">https://neweraintelligence.com</a></p>
+
+    <div class="footer">
+      <span>&copy; 2026 New Era Intelligence Inc. All rights reserved.</span>
+      <a href="../index.html">← All New Era Labs Legal Policies</a>
+    </div>
+  </main>
+</body>
+</html>
