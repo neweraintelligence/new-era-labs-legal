@@ -1,0 +1,164 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy — Landlorder: Rental Manager</title>
+  <style>
+    :root {
+      --bg: #0B0F0E;
+      --card: #121917;
+      --border: rgba(255, 255, 255, 0.09);
+      --text: #F3EFE6;
+      --muted: #9BA7A1;
+      --accent: #D8B973;
+    }
+    * { box-sizing: border-box; }
+    body {
+      margin: 0;
+      padding: 40px 18px 80px;
+      font-family: -apple-system, BlinkMacSystemFont, "Inter", "Segoe UI", Roboto, sans-serif;
+      background: var(--bg);
+      color: var(--text);
+      line-height: 1.65;
+    }
+    .container {
+      max-width: 760px;
+      margin: 0 auto;
+      background: var(--card);
+      border: 1px solid var(--border);
+      border-radius: 18px;
+      padding: 36px 32px;
+      box-shadow: 0 20px 50px rgba(0, 0, 0, 0.45);
+    }
+    .badge {
+      display: inline-block;
+      font-size: 11px;
+      font-weight: 700;
+      letter-spacing: 0.08em;
+      text-transform: uppercase;
+      color: var(--accent);
+      background: rgba(216, 185, 115, 0.12);
+      border: 1px solid rgba(216, 185, 115, 0.3);
+      padding: 4px 10px;
+      border-radius: 999px;
+      margin-bottom: 12px;
+    }
+    h1 {
+      font-size: 28px;
+      line-height: 1.25;
+      margin: 0 0 14px;
+      color: #FFFFFF;
+    }
+    .meta {
+      font-size: 14px;
+      color: var(--muted);
+      padding-bottom: 20px;
+      border-bottom: 1px solid var(--border);
+      margin-bottom: 24px;
+    }
+    .meta code {
+      color: var(--accent);
+      background: rgba(255, 255, 255, 0.05);
+      padding: 2px 6px;
+      border-radius: 5px;
+      font-size: 13px;
+    }
+    h2 {
+      font-size: 18px;
+      color: #FFFFFF;
+      margin: 28px 0 10px;
+    }
+    p, li {
+      font-size: 15px;
+      color: #DCE2DF;
+    }
+    ul {
+      padding-left: 20px;
+      margin: 10px 0 18px;
+    }
+    li {
+      margin-bottom: 10px;
+    }
+    a {
+      color: var(--accent);
+      text-decoration: none;
+    }
+    a:hover {
+      text-decoration: underline;
+    }
+    .footer {
+      margin-top: 32px;
+      padding-top: 20px;
+      border-top: 1px solid var(--border);
+      font-size: 13px;
+      color: var(--muted);
+      display: flex;
+      justify-content: space-between;
+      flex-wrap: wrap;
+      gap: 10px;
+    }
+  </style>
+</head>
+<body>
+  <main class="container">
+    <span class="badge">New Era Labs · Official Privacy Policy</span>
+    <h1>Privacy Policy — Landlorder: Rental Manager</h1>
+    <div class="meta">
+      <strong>Effective Date:</strong> October 25, 2026<br />
+      <strong>Developer:</strong> New Era Intelligence Inc. ("New Era Labs", "we", "us", or "our")<br />
+      <strong>Package ID:</strong> <code>com.neweraintelligence.landlorder</code><br />
+      <strong>Privacy &amp; Support Contact:</strong> <a href="mailto:simon@neweraintelligence.com">simon@neweraintelligence.com</a> · <a href="https://neweraintelligence.com">https://neweraintelligence.com</a>
+    </div>
+
+    <h2>1. Overview</h2>
+    <p>Landlorder is a calm, local-first rental property record-keeping utility built for Canadian small landlords. All portfolio records, tenant contact details, rent ledgers, expenses, inspections, and receipt attachments you enter into Landlorder are stored 100% locally on your device inside your phone's private SQLite database and app-private file storage.</p>
+
+    <h2>2. Information Stored &amp; Processed</h2>
+    <ul>
+      <li><strong>Landlord Workspace Profile (Optional):</strong> Your name, email address, and optional 4–6 digit device PIN stored locally on your phone to label exported reports and lock your workspace.</li>
+<li><strong>Portfolio & Tenancy Records:</strong> Property nicknames, addresses, provinces/territories, unit labels, occupant names and contact details, monthly C$ rent schedules, ledger payments, expense logs, maintenance work items, room inspections, and reminders — stored exclusively on your device.</li>
+<li><strong>Local Attachments (Receipts, Photos & Leases):</strong> Photos of hardware store receipts, repair issues, or room condition checks captured with your camera or selected from your gallery, plus PDF lease files you attach from your device.</li>
+    </ul>
+    <p>New Era Intelligence Inc. does not operate a cloud database that collects, receives, or accesses your landlord portfolio, tenant information, or financial records. No advertising SDKs are included. The only third-party SDKs that send data off the device are Firebase Analytics and Crashlytics, described below.</p>
+
+    <h3>Anonymous usage and crash data</h3>
+    <p>Landlorder uses Google Firebase Analytics and Firebase Crashlytics (provided by Google LLC) to understand, in aggregate, whether the app is working and being used. It records a small set of anonymous events: the app opening, finishing setup, the first time you use the main feature, opening the Pro screen, and buying Pro. Firebase also measures standard retention figures such as first open, sessions and engagement time, and sends crash reports that include the device model, Android version and app version. This data is tied to a random app instance ID, not to your name, email or account. Google derives an approximate country or city from your IP address; the IP address itself is not stored in our reports. These events never contain anything you type or save in the app: no records, notes, photos, names, amounts or precise location. We do not use the advertising ID, ad personalization is turned off, and we never sell this data or use it for advertising. Analytics data is kept for up to 14 months, crash reports for up to 90 days. Clearing the app's data or uninstalling resets the app instance ID.</p>
+
+    <h2>3. Android Permissions &amp; Why We Request Them</h2>
+    <ul>
+      <li><strong>Camera & Photo Library (expo-image-picker):</strong> Used only when you choose to photograph or attach a receipt, repair photo, or inspection photo. Images stay on your device unless you explicitly export and share them.</li>
+<li><strong>Document Picker (expo-document-picker):</strong> Used only when you select a lease PDF or document file from your phone to attach to a unit or tenancy.</li>
+<li><strong>Notifications (expo-notifications):</strong> Used solely to schedule local on-device reminders (such as rent due dates, lease expiries, or insurance renewals). No remote push servers or marketing notifications are used.</li>
+<li><strong>Google Play Billing (com.android.vending.BILLING):</strong> Used by Google Play (and RevenueCat, when enabled for entitlement verification) to process and restore optional Landlorder Pro upgrades. Payment card details are handled entirely by Google Play and are never seen by Landlorder.</li>
+    </ul>
+
+    <h2>4. Data Sharing &amp; Third Parties</h2>
+    <p>Landlorder allows you to generate CRA Form T776-aligned CSV spreadsheets and tenancy PDF summaries on your device. When you tap Share, Android opens the system share sheet (expo-sharing) so you can send the file to your own email or cloud drive. Data only leaves your phone when you explicitly share an export.</p>
+
+    <h2>5. Data Retention &amp; Deletion Controls</h2>
+    <p>Because all data lives on your device, you can permanently delete your entire database and all attached files at any time via Settings → Reset / Wipe Workspace inside the app, or by uninstalling Landlorder from your device.</p>
+
+    <h2>6. Record-Keeping Disclaimer</h2>
+    <p>Landlorder is a personal record-keeping notebook. Recording a rent charge or payment updates your local ledger and does not move money or process bank transfers. Landlorder does not provide legal, tax, or accounting advice.</p>
+
+    <h2>7. Children's Privacy</h2>
+    <p>Landlorder: Rental Manager is designed for adults and is not directed to children under the age of 13 (or the minimum legal age in your jurisdiction). We do not knowingly collect personal information from children.</p>
+
+    <h2>8. Changes to This Privacy Policy</h2>
+    <p>We may update this Privacy Policy from time to time. Any updates will be published at this URL with an updated Effective Date.</p>
+
+    <h2>9. Contact Us</h2>
+    <p>For privacy questions, support, or data deletion requests, contact:<br />
+    <strong>New Era Intelligence Inc. (New Era Labs)</strong><br />
+    Calgary, Alberta, Canada<br />
+    Email: <a href="mailto:simon@neweraintelligence.com">simon@neweraintelligence.com</a><br />
+    Website: <a href="https://neweraintelligence.com">https://neweraintelligence.com</a></p>
+
+    <div class="footer">
+      <span>&copy; 2026 New Era Intelligence Inc. All rights reserved.</span>
+      <a href="../index.html">← All New Era Labs Legal Policies</a>
+    </div>
+  </main>
+</body>
+</html>

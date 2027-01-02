@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Privacy Policy | Bothsure</title>
+  <style>
+    :root { --bg:#FBF7F0; --card:#FFFDF8; --text:#24211E; --muted:#6A6259; --accent:#E3A33B; --lake:#3F7F96; }
+    body { margin:0; padding:40px 18px 80px; font-family:-apple-system,BlinkMacSystemFont,"Inter","Segoe UI",sans-serif; background:var(--bg); color:var(--text); line-height:1.65; }
+    .container { max-width:760px; margin:0 auto; background:var(--card); border:1px solid #E4DACB; border-radius:18px; padding:36px 32px; }
+    h1 { font-size:32px; margin:0 0 8px; }
+    h2 { font-size:20px; margin:28px 0 8px; color:var(--lake); }
+    .muted { color:var(--muted); }
+    a { color:var(--lake); }
+  </style>
+</head>
+<body>
+  <div class="container">
+    <p class="muted">Bothsure · New Era Labs</p>
+    <h1>Privacy Policy</h1>
+    <p class="muted">Last updated 10 November 2026</p>
+    <p>Bothsure helps two people decide on a baby name together, then live with it for a week. It is built to work offline. There is no account and no Bothsure server.</p>
+    <h2>Data we collect</h2>
+    <p><strong>None.</strong> Names you react to, notes, lists, your pairing material, and your Live with it week stay on this phone in a local database. We do not collect personal information. We do not share data with anyone.</p>
+    <h2>What stays on the phone</h2>
+    <ul>
+      <li>Your family setup (surname, siblings, home region, filters)</li>
+      <li>Reactions (Love, Like, Maybe, No), matches, private notes, and your lists</li>
+      <li>A pairing key after a completed QR handshake with your partner</li>
+      <li>Purchase state for the optional one-time Pro unlock (buyer or partner-shared grant)</li>
+    </ul>
+    <h2>Pairing and sync</h2>
+    <p>Pairing starts only when one of you scans the other’s QR code (a completed handshake). Opening the Pair screen alone does not pair you. Sync uses encrypted JSON that you send yourselves (Android share sheet, a messenger, email, or a file you save), including reactions, notes, lists, and (when you bought Pro) a signed purchase grant so your partner’s phone can unlock Pro too. A refund on the buyer’s Google Play purchase propagates as a revoke on the next sync. Unpairing clears a partner-shared Pro grant on the phone that did not buy; the buyer’s own Play-owned unlock stays until Play says otherwise. Bothsure does not relay that payload.</p>
+    <h2>Camera and QR scanning</h2>
+    <p>Camera permission is used only on the scan screen, after an explainer, to read a pairing or sync QR. Decoding runs entirely on this phone with an on-device library (zxing-cpp via CameraX). Bothsure does <strong>not</strong> use Google ML Kit barcode scanning or Google Play services code scanner, and does not send device identifiers or scan diagnostics to Google for QR reading. Nothing from the camera is stored or sent by Bothsure.</p>
+    <h2>Backups</h2>
+    <p>You can export a backup file through the share sheet and restore it from a file you pick or paste. Backup files are <strong>not encrypted</strong> by Bothsure: treat the file like any private document you keep. They do <strong>not</strong> include your pairing key or Pro purchase records. After restoring on a new phone, you must pair again with a QR scan. Restoring never unlocks Pro from the file. Restoring does not upload the file anywhere. Android Auto Backup is disabled (<code>allowBackup=&quot;false&quot;</code>), so Google’s device backup cannot copy the local SQLite database or pairing material.</p>
+    <h2>Name popularity data</h2>
+    <p>The bundled names database includes Canadian and provincial open data (including Alberta under the Open Government Licence - Alberta), United States Social Security Administration national baby name statistics (US federal government work, public domain; SSA omits names with fewer than 5 occurrences in a year), plus England and Wales (ONS). You can set the United States as your home region so Class of / popularity figures use SSA national data. Meanings, when shown, come from adapted Wiktionary text (CC BY-SA 4.0). See Licences in the app.</p>
+    <h2>Payments</h2>
+    <p>Pro is a one-time Google Play purchase (C$9.99, product <code>bothsure_pro_lifetime</code>). Google Play processes the payment. We verify the signed purchase on the device. The purchase is bound to a scrambled account id derived from your pair id (or install id when buying alone); we never see your Google account. That binding is re-granted to your current pair on every sync, including after you pair later or re-pair, so one purchase can unlock Pro on both paired phones. We do not receive your payment card details.</p>
+    <h2>Analytics, ads, crash reporting</h2>
+    <p>None. There is no Firebase, no advertising SDK, and no crash reporter in the app.</p>
+    <h2>Children</h2>
+    <p>Bothsure is for expecting adults deciding on a name. It is not directed at children.</p>
+    <h2>Contact</h2>
+    <p>New Era Labs. Questions about this policy: <a href="mailto:simon@neweraintelligence.com">simon@neweraintelligence.com</a></p>
+  </div>
+</body>
+</html>
